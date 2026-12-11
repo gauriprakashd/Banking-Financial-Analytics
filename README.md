@@ -137,7 +137,6 @@ Dashboard screenshots will be added here.
 ## Project File
 
 [Download Excel Workbook](Banking_Financial_Performance_Analysis.xlsx)
-
 ## Data Sources
 
 - State Bank of India Annual Reports
