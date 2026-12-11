@@ -108,7 +108,26 @@ The rankings are based on a custom equal-weight scoring methodology developed fo
 
 ## Dashboard Preview
 
-Dashboard screenshots will be added here.
+### 1. Financial Performance Dashboard
+
+![Financial Dashboard](financial-dashboard.png)
+
+### 2. Interactive Financial Analysis
+
+![Interactive Analysis](interactive-analysis.png)
+
+### 3. Comparative Bank Performance
+
+![Comparative Analysis](comparative-analysis.png)
+
+### 4. Net Profit and Growth Analysis
+
+![Net Profit Analysis](net-profit-analysis.png)
+
+### 5. Project Overview
+
+![Project Overview](project-overview.png)
+
 
 ## Workbook Structure
 
